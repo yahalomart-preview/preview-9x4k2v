@@ -104,6 +104,8 @@ footer.site h4{color:#fff;font-size:15px;letter-spacing:1px;margin-bottom:12px;f
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;font-size:13.5px;color:#a8b2c6}
 .mbar{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:8px;padding:9px 12px;background:rgba(250,246,238,.97);border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(0,0,0,.06)}
 .mbar .btn{flex:1;padding:12px 10px;font-size:15.5px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.cbox a{overflow-wrap:anywhere}
 .rv{opacity:1;transform:none}
 @media(max-width:619px){.hero .btns .btn:nth-child(3){display:none}}
 @media(min-width:620px){
